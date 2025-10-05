@@ -1,0 +1,760 @@
+{
+	"info": {
+		"_postman_id": "894f6a7e-2ced-4b8d-8a4d-7473812ccd32",
+		"name": "Ai-quiz",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41155660"
+	},
+	"item": [
+		{
+			"name": "quizzes",
+			"item": [
+				{
+					"name": "quizzes",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1ODk4MDc0NywiZXhwIjoxNzU4OTg0MzQ3LCJuYmYiOjE3NTg5ODA3NDcsImp0aSI6IkxpQmM2SkhGeWwxeEpNYjgiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.4bl56ZUki8yf2ciAkBeAa1-syRsoHNdC10xSHOw1278",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "user_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "title",
+									"value": "Sample Quiz",
+									"type": "text"
+								},
+								{
+									"key": "grade",
+									"value": "10",
+									"type": "text"
+								},
+								{
+									"key": "subject",
+									"value": "math",
+									"type": "text"
+								},
+								{
+									"key": "difficulty",
+									"value": "medium",
+									"type": "text"
+								},
+								{
+									"key": "username",
+									"value": "demo",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "password",
+									"value": "124421my",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/api/register",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"api",
+								"register"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "auth",
+			"item": [
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "username",
+									"value": "bob",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "fightclub123",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/api/login",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"api",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ques",
+			"item": []
+		},
+		{
+			"name": "answer",
+			"item": []
+		},
+		{
+			"name": "history",
+			"item": []
+		},
+		{
+			"name": "quizzes",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1ODk4MDc0NywiZXhwIjoxNzU4OTg0MzQ3LCJuYmYiOjE3NTg5ODA3NDcsImp0aSI6IkxpQmM2SkhGeWwxeEpNYjgiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.4bl56ZUki8yf2ciAkBeAa1-syRsoHNdC10xSHOw1278",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "title",
+							"value": "Sample Quiz",
+							"type": "text"
+						},
+						{
+							"key": "grade",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "subject",
+							"value": "math",
+							"type": "text"
+						},
+						{
+							"key": "difficulty",
+							"value": "medium",
+							"type": "text"
+						},
+						{
+							"key": "username",
+							"value": "demo",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "password",
+							"value": "124421my",
+							"type": "text",
+							"disabled": true
+						}
+					]
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/api/register",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"api",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "username",
+							"value": "bob",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "fightclub123",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/api/register",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"api",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "username",
+							"value": "bob",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "fightclub123",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/api/login",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"api",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "questions",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1OTA0MjUxOSwiZXhwIjoxNzU5MDQ2MTE5LCJuYmYiOjE3NTkwNDI1MTksImp0aSI6IjlMNW00RFBXUjZ2ZW1VWUYiLCJzdWIiOiI0IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.PCpRngYmDb2Rsl1tAMfEevkDZAH8L6OPGZwCyS3mR1w",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "quiz_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "question_text",
+							"value": "What is the capital of France?",
+							"type": "text"
+						},
+						{
+							"key": "type",
+							"value": "mcq",
+							"type": "text"
+						},
+						{
+							"key": "correct_answer",
+							"value": "Paris",
+							"type": "text"
+						},
+						{
+							"key": "hint",
+							"value": "It's also known as the city of lights.",
+							"type": "text"
+						},
+						{
+							"key": "difficulty",
+							"value": "easy",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/api/questions",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"api",
+						"questions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "answers",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1OTA0MjUxOSwiZXhwIjoxNzU5MDQ2MTE5LCJuYmYiOjE3NTkwNDI1MTksImp0aSI6IjlMNW00RFBXUjZ2ZW1VWUYiLCJzdWIiOiI0IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.PCpRngYmDb2Rsl1tAMfEevkDZAH8L6OPGZwCyS3mR1w",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "question_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "user_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "answer_text",
+							"value": "paris",
+							"type": "text"
+						},
+						{
+							"key": "is_correct",
+							"value": "true",
+							"type": "text"
+						},
+						{
+							"key": "created_at",
+							"value": "2025-09-28 07:06:20",
+							"type": "text"
+						},
+						{
+							"key": "updated_at",
+							"value": "2025-09-28 07:06:20",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/api/answers",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"api",
+						"answers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "history",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1OTA0MzQ1NCwiZXhwIjoxNzU5MDQ3MDU0LCJuYmYiOjE3NTkwNDM0NTQsImp0aSI6IndrSkhtTkNqc2ZTZU1hTnUiLCJzdWIiOiI0IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.IdiYqkDMjQgMnNU2vCNr-OZq0tsoT5EiWUIo3QPAWmA",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "question_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "user_id",
+							"value": "2",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "answer_text",
+							"value": "paris",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "is_correct",
+							"value": "true",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "created_at",
+							"value": "2025-09-28 07:06:20",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "updated_at",
+							"value": "2025-09-28 07:06:20",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "submission_id",
+							"value": "8",
+							"type": "text"
+						},
+						{
+							"key": "question_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "user_answer",
+							"value": "London",
+							"type": "text"
+						},
+						{
+							"key": "correct",
+							"value": "false",
+							"type": "text"
+						},
+						{
+							"key": "marked_at",
+							"value": "2025-09-28T12:11:00",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/api/history",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"api",
+						"history"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "submit",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1OTA0MzQ1NCwiZXhwIjoxNzU5MDQ3MDU0LCJuYmYiOjE3NTkwNDM0NTQsImp0aSI6IndrSkhtTkNqc2ZTZU1hTnUiLCJzdWIiOiI0IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.IdiYqkDMjQgMnNU2vCNr-OZq0tsoT5EiWUIo3QPAWmA",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "question_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "user_id",
+							"value": "2",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "answer_text",
+							"value": "paris",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "is_correct",
+							"value": "true",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "created_at",
+							"value": "2025-09-28 07:06:20",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "updated_at",
+							"value": "2025-09-28 07:06:20",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "submission_id",
+							"value": "8",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "question_id",
+							"value": "2",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "user_answer",
+							"value": "London",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "correct",
+							"value": "false",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "marked_at",
+							"value": "2025-09-28T12:11:00",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "1",
+							"value": "paris",
+							"type": "text"
+						},
+						{
+							"key": "2",
+							"value": "paris",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/api/quizzes/2/submit",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"api",
+						"quizzes",
+						"2",
+						"submit"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "answers",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1OTA0MzQ1NCwiZXhwIjoxNzU5MDQ3MDU0LCJuYmYiOjE3NTkwNDM0NTQsImp0aSI6IndrSkhtTkNqc2ZTZU1hTnUiLCJzdWIiOiI0IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.IdiYqkDMjQgMnNU2vCNr-OZq0tsoT5EiWUIo3QPAWmA",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "username",
+							"value": "bob",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "password",
+							"value": "fightclub123",
+							"type": "text",
+							"disabled": true
+						}
+					]
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/api/answers",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"api",
+						"answers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "history",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1OTA0MzQ1NCwiZXhwIjoxNzU5MDQ3MDU0LCJuYmYiOjE3NTkwNDM0NTQsImp0aSI6IndrSkhtTkNqc2ZTZU1hTnUiLCJzdWIiOiI0IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.IdiYqkDMjQgMnNU2vCNr-OZq0tsoT5EiWUIo3QPAWmA",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "{{baseURL}}api/api/history",
+					"host": [
+						"{{baseURL}}api"
+					],
+					"path": [
+						"api",
+						"history"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "questions",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2FwaS9sb2dpbiIsImlhdCI6MTc1OTA0MzQ1NCwiZXhwIjoxNzU5MDQ3MDU0LCJuYmYiOjE3NTkwNDM0NTQsImp0aSI6IndrSkhtTkNqc2ZTZU1hTnUiLCJzdWIiOiI0IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.IdiYqkDMjQgMnNU2vCNr-OZq0tsoT5EiWUIo3QPAWmA",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/api/questions/1",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"api",
+						"questions",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		}
+	]
+}

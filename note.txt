@@ -1,0 +1,2 @@
+api routes collections few routes are not tested.
+and ai integration is pending..
