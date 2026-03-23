@@ -1,2 +1,8 @@
 api routes collections few routes are not tested.
 and ai integration is pending..
+make this complete working.
+
+-- 1- correct db schema and make api versioning.
+-- 2- exception handling.
+-- 3- authentication + authorization.
+-- 4- use resource class. 
